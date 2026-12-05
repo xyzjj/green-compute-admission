@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-04T12:40:57.914593+00:00",
+  "retrieved_at": "2026-12-04",
+  "source_workbook": {
+    "filename": "绿算智策_官方公开数据应用案例.xlsx",
+    "sha256": "8faea6ad580731f08c7af458f9bd60abb13889f4be8bcc501c2cc03eca3b7294",
+    "bytes": 633320,
+    "note": "已修正 ThinkSystem 拼写与分钟显示格式；数据值未变，导出的 CSV 哈希保持不变。"
+  },
+  "datasets": {
+    "gb_carbon": {
+      "file": "gb_carbon_2023-01-01_48h.csv",
+      "rows": 96,
+      "sha256": "271315519b530d2b49b496483a650c44535016709b3cccca37ce1d21e1630f41",
+      "bytes": 7714,
+      "title": "Great Britain 48h half-hourly carbon intensity",
+      "publisher": "NESO / National Grid ESO Carbon Intensity API",
+      "url": "https://api.carbonintensity.org.uk/intensity/date/2023-01-01",
+      "trust": "published",
+      "timezone": "UTC",
+      "note": "actual 为事后估计实际值；forecast 为决策时点预测值；二者不可混用。",
+      "limitations": "仅 48 小时；不含北爱尔兰；不能代表青海电网。"
+    },
+    "eagle_jobs": {
+      "file": "eagle_jobs_2023-01-01.csv",
+      "rows": 7643,
+      "sha256": "2466d1e2425a5c73c0b93f7e0638ffee0c2fd8f54202bb3ee57af6e850fd8b42",
+      "bytes": 928707,
+      "title": "NREL Eagle supercomputer jobs submitted on 2023-01-01",
+      "publisher": "NREL / OpenEI",
+      "url": "https://catalog.data.gov/dataset/nrel-eagle-supercomputer-jobs",
+      "trust": "published",
+      "timezone": "原始时间未标注时区，保持原值",
+      "note": "GPU/节点/CPU 为申请数；模型、工作量与实际使用卡数未公开。",
+      "limitations": "HPC 作业，不是 LLM 推理；仅 69 条 GPU 作业；不能当作昇腾性能。"
+    },
+    "spec_power": {
+      "file": "spec_power_2023-02-28.csv",
+      "rows": 11,
+      "sha256": "a60bce15585e22880d9239d24c3ab36afea5c136a5aeed0de25f2f686fe49bc6",
+      "bytes": 547,
+      "title": "SPECpower_ssj2008 single-node power (Beijing test)",
+      "publisher": "SPEC",
+      "url": "https://www.spec.org/power_ssj2008/results/res2023q1/power_ssj2008-20230228-01231.html",
+      "trust": "published",
+      "note": "AMD EPYC CPU 服务器，非昇腾 910B；只有负载阶段均值，没有逐秒曲线。",
+      "limitations": "不能外推到 NPU；缺少采样间隔与任务级功率曲线。"
+    },
+    "qinghai_official": {
+      "file": "qinghai_official_2021_2023.csv",
+      "rows": 21,
+      "sha256": "3f552104c165e24a29e1d75d43b855fe2ea397604f29fdf0a0b9e616ac9bab9b",
+      "bytes": 6906,
+      "title": "青海省 2021–2023 电力平均二氧化碳排放因子、发电结构与 PUE",
+      "publisher": "生态环境部 / 国家统计局 / 国家能源局西北监管局 / 工信部",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202512/t20251231_1139517.html",
+      "trust": "published",
+      "note": "年度平均因子，不能识别日内低碳窗口；CO2 不等于 CO2e。",
+      "limitations": "无小时级青海碳强度；PUE 为约值；不能证明同一机房闭环。"
+    }
+  },
+  "license_note": "各来源的许可与引用条款请以原始站点为准；引用时保留发布机构、口径与检索日期。"
+}

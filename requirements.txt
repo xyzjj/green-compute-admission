@@ -1,0 +1,8 @@
+# 公开链接的“核心演示版”依赖：不包含 Nexent / MCP / smolagents。
+# 用法：在 cloud 分支把 requirements.txt 替换为本文件，链接可演示 4 个核心页签；
+# 「Nexent 决策智能体」页签会提示“当前部署未安装智能体依赖”，不会伪造成功。
+# 完整功能（含智能体）请用华为云 ECS + requirements.txt。
+streamlit>=1.55,<2
+pandas>=2.0,<3
+plotly>=5.20,<8
+python-dotenv>=1.0,<2
