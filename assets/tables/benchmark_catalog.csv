@@ -1,0 +1,11 @@
+task_type,model_name,workload_size,device_type,device_count,p80_minutes,sample_count,data_source,source_note
+batch_inference,demo_model,10000,SIMULATED_NPU,8,82.0,20,synthetic,内置演示基准
+batch_inference,demo_model,10000,SIMULATED_NPU,4,168.0,15,synthetic,阶梯基准
+batch_inference,qwen2.5-72b,20000,SIMULATED_NPU,8,110.0,61,synthetic,扩展基准
+batch_inference,qwen2.5-72b,50000,SIMULATED_NPU,16,140.8,15,synthetic,扩展基准
+batch_inference,deepseek-r1-32b,50000,SIMULATED_NPU,16,172.0,61,synthetic,扩展基准
+batch_inference,deepseek-r1-32b,100000,SIMULATED_NPU,32,179.5,15,synthetic,扩展基准
+batch_inference,pangu_alpha,5000,SIMULATED_NPU,8,231.9,45,synthetic,扩展基准
+batch_inference,pangu_alpha,25000,SIMULATED_NPU,16,295.4,15,synthetic,扩展基准
+lora_finetune,pangu_alpha,5000,SIMULATED_NPU,8,234.5,30,synthetic,扩展基准
+lora_finetune,pangu_alpha,10000,SIMULATED_NPU,8,,0,synthetic,证据不足缺口

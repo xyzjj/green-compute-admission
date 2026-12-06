@@ -1,0 +1,229 @@
+{
+  "manifest_version": "asset-catalog-v1",
+  "generated_at": "2026-12-06T02:13:05.315489+00:00",
+  "root": "assets",
+  "note": "资产为演示/公开数据；图像为示意图，设备与合同为 synthetic，不构成官方规格或法律文件。",
+  "assets": [
+    {
+      "asset_id": "DOC-WO-001",
+      "title": "任务工单 T001（演示样例）",
+      "modality": "text",
+      "path": "assets/docs/workorder_t001.md",
+      "source_type": "synthetic",
+      "trust_level": "demo",
+      "description": "批量推理任务 T001 的工单：demo_model、10000 items、8 卡、8 小时截止、6 小时等待、2.0 kW。",
+      "entities": [
+        "Task:T001",
+        "Model:demo_model",
+        "Device:ASCEND_910B",
+        "Site:SITE-QH",
+        "Contract:SLA-2026-001",
+        "Metric:P80"
+      ],
+      "keywords": [
+        "工单",
+        "T001",
+        "batch_inference",
+        "10000",
+        "8卡",
+        "截止",
+        "等待",
+        "功率"
+      ],
+      "sha256": "fbcb2ee034396768b89de1e4aac476f0b41e016737b5f5c2dc7169b8611533a4",
+      "bytes": 1387,
+      "updated_at": "2026-12-06T02:12:15.020849+00:00"
+    },
+    {
+      "asset_id": "DOC-DEV-001",
+      "title": "昇腾 910B 八卡节点（演示配置卡）",
+      "modality": "text",
+      "path": "assets/docs/device_ascend_910b.md",
+      "source_type": "synthetic",
+      "trust_level": "demo",
+      "description": "八卡节点示例配置、32 张模拟快照、任务总平均功率 2.0 kW 的口径说明。",
+      "entities": [
+        "Device:ASCEND_910B",
+        "Site:SITE-QH",
+        "Task:T001"
+      ],
+      "keywords": [
+        "910B",
+        "八卡",
+        "功率",
+        "2.0 kW",
+        "资源快照",
+        "单卡",
+        "节点"
+      ],
+      "sha256": "ab605d865b5e2e30ce21e1f77d9aa89f93acf247f90f7c75435c4ba1f1cb3d9f",
+      "bytes": 1208,
+      "updated_at": "2026-12-06T02:12:17.215859+00:00"
+    },
+    {
+      "asset_id": "DOC-SLA-001",
+      "title": "SLA-2026-001 服务等级协议（演示样例）",
+      "modality": "text",
+      "path": "assets/docs/sla_contract_sla001.md",
+      "source_type": "synthetic",
+      "trust_level": "demo",
+      "description": "T001 的 8 小时完成时限、6 小时最长等待、超期协商与审计要求。",
+      "entities": [
+        "Contract:SLA-2026-001",
+        "Task:T001",
+        "Site:SITE-QH",
+        "CarbonFactor:QH2023",
+        "Metric:SLA_BREACH"
+      ],
+      "keywords": [
+        "SLA",
+        "违约",
+        "超期",
+        "截止",
+        "协商",
+        "合同",
+        "8小时",
+        "6小时"
+      ],
+      "sha256": "e655f996aa282b637895d396de99f8b2352400bc4a821ea41cca58c1508097b6",
+      "bytes": 1479,
+      "updated_at": "2026-12-06T02:12:19.837679+00:00"
+    },
+    {
+      "asset_id": "DOC-CARBON-001",
+      "title": "青海电力平均碳因子 2023（公开数据说明）",
+      "modality": "text",
+      "path": "assets/docs/carbon_policy_qinghai.md",
+      "source_type": "published",
+      "trust_level": "published",
+      "description": "青海 2023 年官方电力平均碳因子 0.1796 kgCO2/kWh，年均值与日内曲线的口径边界。",
+      "entities": [
+        "CarbonFactor:QH2023",
+        "Policy:QH-CARBON-2023",
+        "Site:SITE-QH",
+        "Metric:CARBON_INTENSITY"
+      ],
+      "keywords": [
+        "青海",
+        "碳因子",
+        "0.1796",
+        "kgCO2/kWh",
+        "年均",
+        "日内",
+        "绿电",
+        "碳排"
+      ],
+      "sha256": "08e8a1b7f78269a49b35623ad562c9b9600a6e75caf907e764bcf93bd9eea987",
+      "bytes": 1405,
+      "updated_at": "2026-12-06T02:12:22.775652+00:00"
+    },
+    {
+      "asset_id": "TAB-BENCH-001",
+      "title": "历史基准样本目录（synthetic）",
+      "modality": "table",
+      "path": "assets/tables/benchmark_catalog.csv",
+      "source_type": "synthetic",
+      "trust_level": "demo",
+      "description": "演示模型/工作量/卡数组合的 P80 与样本量，包含 lora/8/10000 的证据不足缺口。",
+      "entities": [
+        "Model:demo_model",
+        "Model:qwen2.5-72b",
+        "Model:deepseek-r1-32b",
+        "Model:pangu_alpha",
+        "Metric:P80"
+      ],
+      "keywords": [
+        "基准",
+        "P80",
+        "耗时",
+        "样本",
+        "证据不足",
+        "qwen",
+        "deepseek",
+        "pangu"
+      ],
+      "sha256": "e51013726ab4f7543199330aca839016f8e07ae255d745a49591a777112edbb7",
+      "bytes": 939,
+      "updated_at": "2026-12-06T02:12:32.912792+00:00"
+    },
+    {
+      "asset_id": "TAB-GRID-001",
+      "title": "英国电网 48 小时碳强度样本（published）",
+      "modality": "table",
+      "path": "assets/tables/grid_carbon_48h.csv",
+      "source_type": "published",
+      "trust_level": "published",
+      "description": "GB 电网 96 段半小时碳强度与预测/实际序列，用于排程回放。",
+      "entities": [
+        "Site:GB",
+        "Metric:CARBON_INTENSITY",
+        "Policy:GB-CARBON"
+      ],
+      "keywords": [
+        "英国",
+        "电网",
+        "碳强度",
+        "96段",
+        "半小时",
+        "forecast",
+        "回放"
+      ],
+      "sha256": "271315519b530d2b49b496483a650c44535016709b3cccca37ce1d21e1630f41",
+      "bytes": 7714,
+      "updated_at": "2026-12-04T12:40:57.789146+00:00"
+    },
+    {
+      "asset_id": "IMG-RACK-001",
+      "title": "任务—设备—站点—碳因子拓扑图",
+      "modality": "image",
+      "path": "assets/images/rack_topology.png",
+      "source_type": "synthetic",
+      "trust_level": "demo",
+      "description": "展示 T001、910B 八卡节点、SITE-QH、QH2023 碳因子、SLA 合同与 P80 指标之间的关系；图像本身为演示示意图。",
+      "entities": [
+        "Task:T001",
+        "Device:ASCEND_910B",
+        "Site:SITE-QH",
+        "CarbonFactor:QH2023",
+        "Contract:SLA-2026-001"
+      ],
+      "keywords": [
+        "拓扑",
+        "机柜",
+        "八卡",
+        "站点",
+        "关系图",
+        "图谱",
+        "图像"
+      ],
+      "sha256": "18d6deb8fb349e1d3a876d9fec1e166208e99073da87ee6e62e2dea2e5668aa4",
+      "bytes": 176550,
+      "updated_at": "2026-12-06T02:12:56.418345+00:00"
+    },
+    {
+      "asset_id": "IMG-CURVE-001",
+      "title": "碳强度日内曲线（derived，年均值锚定官方）",
+      "modality": "image",
+      "path": "assets/images/carbon_curve.png",
+      "source_type": "derived",
+      "trust_level": "published_anchor",
+      "description": "24 点碳强度曲线与旧曲线对比，年均值 0.1796 kgCO2/kWh；日内形状为假设。",
+      "entities": [
+        "CarbonFactor:QH2023",
+        "Policy:QH-CARBON-2023",
+        "Metric:CARBON_INTENSITY"
+      ],
+      "keywords": [
+        "碳曲线",
+        "日内",
+        "峰谷",
+        "0.1796",
+        "绿电",
+        "可视化"
+      ],
+      "sha256": "f8e5005f6da17bf7eebaa78b9e0319101d9a07efbf20ced4d3ec1dd9862974bb",
+      "bytes": 147051,
+      "updated_at": "2026-12-04T12:52:56.076757+00:00"
+    }
+  ]
+}
