@@ -522,7 +522,24 @@ def _simulate_option(base_inputs: Mapping, changes: Dict[str, Any]) -> Optional[
         return None
 
 
-def diagnose_counterfactual(result: Mapping, inputs: Any = None) -> List[Dict[str, Any]]:
+def render_counterfactual_card(
+    result: Mapping,
+    inputs: Any = None,
+    key_prefix: str = "issue_cf",
+) -> List[Dict[str, Any]]:
+    """渲染反事实卡片（兼容旧调用名）。
+
+    真正的推演与渲染在 diagnose_counterfactual；这里保留一个稳定入口，
+    避免异常/拦截分支因为函数名漂移而 NameError。
+    """
+    return diagnose_counterfactual(result, inputs, key_prefix=key_prefix)
+
+
+def diagnose_counterfactual(
+    result: Mapping,
+    inputs: Any = None,
+    key_prefix: str = "issue_cf",
+) -> List[Dict[str, Any]]:
     """对未通过的任务，计算“改哪个可协商参数才可能通过”，并如实给出重算结果。
 
     只动截止时间、最大等待与卡数这类可协商资源参数；不会建议改模型或缩小规模去
